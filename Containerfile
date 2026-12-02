@@ -4,7 +4,7 @@ MAINTAINER LSIT Systems <lsitops@lsit.ucsb.edu>
 
 USER root
 
-RUN conda install -y \
+RUN mamba install -y \
     datalad\
     dcm2bids\
     dcm2niix\
